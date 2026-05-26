@@ -19,7 +19,7 @@ export function Portfolio() {
         {projects.map((p, i) => (
           <motion.a
             key={p.title}
-            href="https://github.com/MandaAlmeida"
+            href={p.link || "https://github.com/MandaAlmeida"}
             target="_blank"
             rel="noreferrer"
             initial={{ opacity: 0, y: 30 }}
