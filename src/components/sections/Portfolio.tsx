@@ -34,25 +34,9 @@ export function Portfolio() {
                 <img
                   src={p.image}
                   alt={p.title}
-                  className="absolute inset-0 w-full h-full object-cover opacity-80"
+                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
               )}
-              <div className="absolute inset-8 rounded-xl bg-background/80 backdrop-blur border border-border shadow-2xl group-hover:scale-105 transition-transform duration-700">
-                <div className="flex items-center gap-1.5 px-4 py-2.5 border-b border-border">
-                  <div className="h-2.5 w-2.5 rounded-full bg-red-400/70" />
-                  <div className="h-2.5 w-2.5 rounded-full bg-yellow-400/70" />
-                  <div className="h-2.5 w-2.5 rounded-full bg-green-400/70" />
-                </div>
-                <div className="p-5 space-y-2">
-                  <div className="h-2 w-1/3 rounded bg-foreground/20" />
-                  <div className="h-2 w-2/3 rounded bg-foreground/10" />
-                  <div className="grid grid-cols-3 gap-2 pt-3">
-                    <div className="aspect-square rounded bg-[var(--violet)]/30" />
-                    <div className="aspect-square rounded bg-[var(--cyan)]/30" />
-                    <div className="aspect-square rounded bg-[var(--neon)]/30" />
-                  </div>
-                </div>
-              </div>
             </div>
             <div className="p-7 flex items-start justify-between gap-4">
               <div>
