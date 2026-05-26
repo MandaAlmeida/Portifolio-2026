@@ -1,4 +1,5 @@
 import logoPortfolio from "../assets/logo_portifolio.png";
+import goldTechImage from "../assets/gold_tech_landingpage.png";
 
 export const projects = [
   {
@@ -34,6 +35,6 @@ export const projects = [
     title: "Gold Tech Sistemas",
     desc: "Website corporativo ERP para varejo com carrossel infinito, scroll reveal e interatividade vanilla — HTML5 + CSS3 + JavaScript.",
     grad: "from-amber-500/40 to-orange-500/20",
-    image: logoPortfolio,
+    image: goldTechImage,
   },
 ];
