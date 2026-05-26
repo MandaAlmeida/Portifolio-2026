@@ -29,4 +29,11 @@ export const projects = [
     grad: "from-emerald-400/30 to-cyan-500/20",
     image: logoPortfolio,
   },
+  {
+    tag: "Freelancer",
+    title: "Gold Tech Sistemas",
+    desc: "Website corporativo ERP para varejo com carrossel infinito, scroll reveal e interatividade vanilla — HTML5 + CSS3 + JavaScript.",
+    grad: "from-amber-500/40 to-orange-500/20",
+    image: logoPortfolio,
+  },
 ];
