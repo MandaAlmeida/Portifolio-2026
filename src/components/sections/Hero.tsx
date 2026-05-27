@@ -65,9 +65,9 @@ export function Hero() {
             <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition" />
           </a>
           <a
-            href="/cv-amanda-almeida.pdf"
-            download
-            className="inline-flex items-center gap-2 rounded-full glass px-7 py-3.5 text-sm font-semibold text-foreground hover:border-[var(--neon)] transition"
+            href="/Amanda_Fonseca_Curriculo.pdf"
+            download="Amanda_Fonseca_Curriculo.pdf"
+            className="inline-flex items-center gap-2 rounded-full glass px-7 py-3.5 text-sm font-semibold text-foreground hover:border-neon transition"
           >
             <Download className="h-4 w-4" /> Baixar currículo
           </a>
