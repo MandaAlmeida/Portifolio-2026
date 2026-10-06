@@ -2,7 +2,7 @@ export const experience = [
   {
     title: "Desenvolvedora Full Stack Júnior",
     company: "DataSide",
-    period: "03/2026 – atual",
+    period: "03/2026 – 10/2026",
     description: "Desenvolvimento e manutenção de aplicações Full Stack com NestJS, React, React Native, Python e FastAPI. Criação de APIs REST escaláveis, interfaces web responsivas e funcionalidades mobile. Trabalho com IA, testes unitários com Jest e bancos de dados SQL/NoSQL.",
     technologies: ["NestJS", "React", "React Native", "Python", "FastAPI", "Jest", "PostgreSQL", "MongoDB"],
   },
